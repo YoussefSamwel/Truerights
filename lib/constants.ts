@@ -1,8 +1,72 @@
 import { Ban, Gavel, AlertTriangle, Shield, DollarSign, Clock, Baby, Briefcase, AlertCircle } from 'lucide-react';
 
+/**
+ * Portfolio/demo mode. When on, the intake form always confirms successfully
+ * even if the database is unreachable or not configured.
+ * Set NEXT_PUBLIC_DEMO_MODE=false to enforce real submissions.
+ */
+export const DEMO_MODE = process.env.NEXT_PUBLIC_DEMO_MODE !== 'false';
+
 export const PHONE_NUMBER = '323-558-1990';
 export const COMPANY_NAME = 'TrueRights';
-export const CONTACT_EMAIL = 'info@truerights.com';
+export const CONTACT_EMAIL = 'support@truerights.com';
+
+export const BUSINESS_HOURS = 'Mon-Fri 9am-8pm · Sat-Sun 9am-6pm';
+export const BUSINESS_HOURS_SHORT = 'Mon-Fri 9am-8pm';
+
+export const RESPONSIBLE_ATTORNEY = {
+  name: 'Nick Alexandroff',
+  address: '16542 Ventura Blvd, Suite 203, Encino, CA 91436-5019',
+};
+
+/**
+ * Attorneys and firms participating in the joint advertising program.
+ * Listed on /sponsors as required by California advertising rules.
+ */
+export const SPONSORS = [
+  {
+    firm: 'Antony Tung & Associates',
+    attorney: 'Antony Kimball Tung',
+    barNumber: '259158',
+    address: '445 S Figueroa St, Ste 2650, Los Angeles, CA 90071',
+    licensedIn: 'CA',
+  },
+  {
+    firm: 'Bob Nehoray APC',
+    attorney: 'Babak "Bob" Nehoray',
+    barNumber: '210793',
+    address: '16542 Ventura Blvd, Ste 417, Encino, CA 91436',
+    licensedIn: 'CA',
+  },
+  {
+    firm: 'LOYR, APC',
+    attorney: 'Young W. Ryu, Esq.',
+    barNumber: '266372',
+    address: '1055 Wilshire Blvd., Suite 1460, Los Angeles, CA 90017',
+    licensedIn: 'CA',
+  },
+  {
+    firm: 'Sina Law Group',
+    attorney: 'Reza Sina',
+    barNumber: '250428',
+    address: '700 N. Brand Blvd. #1180, Glendale, CA 91203',
+    licensedIn: 'CA',
+  },
+  {
+    firm: 'Weisband, APC',
+    attorney: 'Douglas Weisband',
+    barNumber: '332262',
+    address: '2307 Fenton Parkway, Suite 107-202, San Diego, California 92108',
+    licensedIn: 'CA',
+  },
+  {
+    firm: 'Wilshire Law Firm',
+    attorney: 'Bobby Babak Saadian',
+    barNumber: '250377',
+    address: '600 South Figueroa Street Sky Lobby, Los Angeles, CA 90017',
+    licensedIn: 'CA',
+  },
+];
 
 export const PRACTICE_AREAS = [
   { title: 'Wrongful Termination', icon: Ban, desc: 'Fired illegally or for a protected reason.' },
